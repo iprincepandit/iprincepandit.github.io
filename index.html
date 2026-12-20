@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0d">
+  <meta name="description" content="Princekumar Pandit, a biomedical engineering student in Pune. Explore his wearable scoliosis screening prototype, graph neural network research at IIT Dharwad and other projects.">
+  <meta name="author" content="Princekumar Pandit">
+  <meta property="og:title" content="Princekumar Pandit · Biomedical Engineering">
+  <meta property="og:description" content="Wearable medical devices, sensors and machine learning. Projects and research from MIT ADT University and IIT Dharwad.">
+  <meta property="og:type" content="profile">
+  <title>Princekumar Pandit · Biomedical Engineering</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="assets/fonts/Manrope_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/princekumar.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="logo" viewBox="0 0 62 35">
+      <path d="M1 1h14.2c7 0 11.8 4.4 11.8 11.2 0 7.1-4.9 11.4-12.1 11.4H9.2v10.2H1V1Zm8.2 6.9v8.8h5.3c2.8 0 4.5-1.7 4.5-4.5 0-2.6-1.7-4.3-4.6-4.3H9.2Z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
+      <path d="M29 1h14.2C50.2 1 55 5.4 55 12.2c0 7.1-4.9 11.4-12.1 11.4h-5.7v10.2H29V1Zm8.2 6.9v8.8h5.3c2.8 0 4.5-1.7 4.5-4.5 0-2.6-1.7-4.3-4.6-4.3h-5.2Z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
+      <circle cx="56.5" cy="29.5" r="4.9" fill="#ff804e" stroke="none"/>
+    </symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6M8 12h8m-8 4h5"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7.5 5.2a1 1 0 0 1 1.5-.87l11 6.8a1 1 0 0 1 0 1.74l-11 6.8a1 1 0 0 1-1.5-.87z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.65"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1.3"/><rect width="7" height="7" x="14" y="3" rx="1.3"/><rect width="7" height="7" x="3" y="14" rx="1.3"/><rect width="7" height="7" x="14" y="14" rx="1.3"/></symbol>
+    <symbol id="i-email" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 7.2 5.5a2.2 2.2 0 0 0 2.6 0L20.5 6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3 1.5a1.5 1.5 0 0 0-1.5 1.6v17.8A1.5 1.5 0 0 0 3 22.5h18a1.5 1.5 0 0 0 1.5-1.6V3.1A1.5 1.5 0 0 0 21 1.5Zm4.9 17.8H4.7V9.1h3.2ZM6.3 7.7A1.85 1.85 0 1 1 6.3 4a1.85 1.85 0 0 1 0 3.7Zm13.1 11.6h-3.2v-5c0-1.2 0-2.7-1.65-2.7s-1.9 1.3-1.9 2.6v5.1H9.5V9.1h3.05v1.4h.04a3.35 3.35 0 0 1 3.02-1.67c3.22 0 3.79 2.1 3.79 4.86Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.4 11.4 0 0 0-3.6 22.22c.57.1.78-.24.78-.55v-2.12c-3.17.69-3.84-1.35-3.84-1.35-.52-1.32-1.27-1.67-1.27-1.67-1.03-.71.08-.7.08-.7 1.14.08 1.74 1.18 1.74 1.18 1.02 1.75 2.67 1.25 3.32.95.1-.74.4-1.25.72-1.54-2.53-.29-5.19-1.27-5.19-5.64 0-1.25.44-2.27 1.17-3.07-.12-.29-.51-1.45.11-3.03 0 0 .95-.31 3.14 1.17a10.8 10.8 0 0 1 5.72 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.58.23 2.74.11 3.03.73.8 1.17 1.82 1.17 3.07 0 4.38-2.67 5.34-5.21 5.63.41.35.77 1.05.77 2.12v3.14c0 .31.21.66.78.55A11.4 11.4 0 0 0 12 .9Z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5.2 2.8h2.5c.8 0 1.5.5 1.7 1.3l.9 3.6c.2.7 0 1.4-.6 1.9l-1.4 1.2a16.6 16.6 0 0 0 5 5l1.3-1.5c.5-.5 1.1-.7 1.8-.5l3.5.9c.8.2 1.4.9 1.4 1.7v2.5c0 1.5-1.2 2.6-2.7 2.4A18.2 18.2 0 0 1 2.8 5.5c-.2-1.5.9-2.7 2.4-2.7Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.4"/><path d="M16 5V4a1.7 1.7 0 0 0-1.7-1.7h-10A2.3 2.3 0 0 0 2 4.6v9.7A1.7 1.7 0 0 0 3.7 16H5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="15" rx="3"/><path d="M2 11h5l2-4 3 8 2-5 1 1h7M8 21h8M12 18v3"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3m-6 14v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+    <symbol id="i-node" viewBox="0 0 24 24"><g><circle cx="5" cy="6" r="2.6"/><circle cx="19" cy="5" r="2.6"/><circle cx="12" cy="13" r="2.6"/><circle cx="4" cy="19" r="2.6"/><circle cx="20" cy="19" r="2.6"/></g><path d="m7 8 3 3m4 0 3-4M6 17.5l4-3m4 0 4 3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-testing" viewBox="0 0 24 24"><path d="m8 12 3 3 5-6M12 2 3.5 5v6c0 6 5 10 8.5 11 3.5-1 8.5-5 8.5-11V5Z"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#about" class="brand" aria-label="Princekumar Pandit, home"><svg aria-hidden="true" viewBox="0 0 62 35"><use href="#logo"/></svg></a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-tools">
+        <a class="btn outline resume" href="#resume"><svg class="ico" aria-hidden="true"><use href="#i-file"/></svg>Request résumé</a>
+        <button id="menu" class="round" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav" hidden><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="about" aria-labelledby="name">
+      <div class="intro">
+        <p class="availability"><span aria-hidden="true"></span>Open to internships</p>
+        <h1 id="name" aria-label="Princekumar Pandit">Princekumar<br><span class="surname">Pandit<span class="period">.</span>
+          <svg class="pulse" viewBox="0 0 218 86" fill="none" aria-hidden="true">
+            <defs><linearGradient id="pulse-fade"><stop stop-color="#ff814c" stop-opacity="0"/><stop offset=".28" stop-color="#ff814c"/><stop offset=".72" stop-color="#ff814c"/><stop offset="1" stop-color="#ff814c" stop-opacity="0"/></linearGradient></defs>
+            <path id="wave" pathLength="100" stroke="url(#pulse-fade)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M1 48h41c7 0 8-10 14-10s6 10 13 10h11l6 10 10-52 11 72 9-36 5 6h16c9 0 9-17 19-17s9 17 21 17h40"/>
+            <use href="#wave" class="glint"/></svg>
+        </span></h1>
+        <p class="role">Biomedical Engineering Student</p>
+        <p class="lede">I build wearable devices and machine learning models. My projects include a belt that measures trunk rotation and a neural network I trained at <strong>IIT Dharwad</strong>.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg>View projects</a>
+          <a class="btn outline" href="#contact"><svg class="ico" aria-hidden="true"><use href="#i-email"/></svg>Get in touch</a>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="photo">
+          <img loading="eager" fetchpriority="high" src="assets/princekumar.webp" width="1008" height="942" alt="Princekumar Pandit standing in warm sunlight against a brick wall">
+          <div class="photo-caption">
+            <span class="place"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>Pune, India</span>
+            <div class="socials">
+              <a href="https://github.com/iprincepandit" class="round" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg></a>
+              <a href="https://www.linkedin.com/in/iprincepandit" class="round" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap divided section-projects" id="projects" aria-labelledby="project-heading">
+      <div class="section-head">
+        <h2 id="project-heading"><span>Selected projects</span><span class="period">.</span></h2>
+        <button type="button" id="more" aria-expanded="false" aria-controls="extra" hidden><span>View all 6</span><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
+      </div>
+      <div class="project-grid" id="featured">
+        <article class="project" id="scoliosis">
+          <div class="art  pos-0" aria-hidden="true"></div>
+          <div class="project-info">
+            <p class="category">Medical devices</p>
+            <h3><a class="case-link" href="#scoliosis">Scoliosis screening wearable<span class="case-plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></a></h3>
+            <p class="summary">I built a wearable belt that uses two inertial sensors to measure trunk asymmetry during a forward bend.</p>
+          </div>
+          <div class="case">
+            <div class="meta"><span>Major project</span><span>Mar – Nov 2026</span></div>
+            <h3 class="subtopic">What the belt measures</h3>
+            <p>For my major project at MIT ADT University, I designed and stitched an elastic belt for preliminary scoliosis screening in children under ten. It compares how much the upper and lower trunk rotate during the Adams forward bend. When both regions rotate together, the difference stays close to zero.</p>
+            <h3 class="subtopic">Sensor placement and acquisition</h3>
+            <p>I mounted two MPU6050 inertial measurement units (IMUs) flat against the belt, one at the thoracic level and one at the lumbar level. An Arduino Uno R3 samples three accelerometer axes and the roll rate from each IMU at 100 Hz. The sensors share an I²C bus at addresses 0x68 and 0x69 through a bidirectional 5 V to 3.3 V level converter.</p>
+            <h3 class="subtopic">Calibration and sensor fusion</h3>
+            <p>With the wearer standing still, the firmware averages 100 samples per IMU to establish the neutral angle and gyroscope bias. If the angular standard deviation exceeds 0.5°, it rejects the calibration.</p>
+            <p>During a 2–3 second forward bend hold, a complementary filter combines the integrated, bias-corrected gyroscope estimate (98%) with accelerometer roll (2%). I calculated roll as <span class="equation">atan2(Ay, Az) × 180/π</span>. The filter uses that correction only when acceleration is between 0.9 g and 1.1 g, reducing drift without treating sudden movement as tilt.</p>
+            <h3 class="subtopic">From rotation to an LED signal</h3>
+            <p>After subtracting each sensor’s baseline, the firmware computes the absolute difference between the two angles, Δθ. A rolling median over 30 samples (0.3 seconds) suppresses spikes. Adding ±0.3° of hysteresis keeps the LEDs from flickering near a threshold.</p>
+            <figure class="measurements">
+              <figcaption>Prototype readings <span>Upper − lower</span></figcaption>
+              <div class="trial"><span>12.40° − 7.85° = <b>4.55°</b></span><strong>Repeat</strong></div>
+              <div class="trial green"><span>4.20° − 3.15° = <b>1.05°</b></span><strong>Normal</strong></div>
+              <div class="scale" aria-hidden="true">
+                <span class="pin pin-b">1.05°</span><span class="pin pin-a">4.55°</span>
+                <span class="tick edge">0°</span><span class="tick low">2.5°</span><span class="tick high">5.5°</span><span class="tick end">8°</span>
+              </div>
+            </figure>
+            <p>In the first test, 4.55° fell in the yellow “Repeat” band. The second reading, 1.05°, lit the green LED. The prototype switches to red and sounds a piezo buzzer at 5.5° or above.</p>
+            <p class="scope">These are engineering test results. The thresholds are provisional and clinical validation is pending. The belt measures trunk asymmetry and cannot diagnose scoliosis.</p>
+            <ul class="tags"><li>Arduino Uno R3</li><li>MPU6050</li><li>I²C</li><li>Sensor fusion</li><li>Biomechanics</li></ul>
+          </div>
+        </article>
+        <article class="project" id="atom-typing">
+          <div class="art  pos-1" aria-hidden="true"></div>
+          <div class="project-info">
+            <p class="category">Machine learning</p>
+            <h3><a class="case-link" href="#atom-typing">Molecular atom typing<span class="case-plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></a></h3>
+            <p class="summary">My graph neural network predicted atom types with 96.44% test accuracy on a dataset of 39,807 molecules.</p>
+          </div>
+          <div class="case">
+            <div class="meta"><span>IIT Dharwad</span><span>May – Jul 2026</span></div>
+            <h3 class="subtopic">Research question</h3><p>Can a model infer the force-field type of each atom from its molecular neighbourhood? I worked on this problem in the Computational Chemistry Lab at IIT Dharwad.</p>
+            <h3 class="subtopic">Data and model</h3><p>I used PubChem, RDKit and CGenFF to prepare 39,807 molecules containing 770,902 atoms across 157 of 158 classes. I represented each molecule as a graph and used 2,048-bit, radius-2 Morgan fingerprints as atom features.</p>
+            <h3 class="subtopic">Evaluation</h3><p>I split whole molecules into training, validation and test sets in an 80:10:10 ratio. I trained the graph convolutional network with Adam and cross-entropy loss. Test accuracy reached 96.44%, with a macro F1 score of 0.8499.</p>
+            <ul class="tags"><li>PyTorch</li><li>PyTorch Geometric</li><li>RDKit</li><li>CGenFF</li></ul>
+          </div>
+        </article>
+        <article class="project" id="drought">
+          <div class="art  pos-2" aria-hidden="true"></div>
+          <div class="project-info">
+            <p class="category">Data science</p>
+            <h3><a class="case-link" href="#drought">Drought prediction<span class="case-plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></a></h3>
+            <p class="summary">I compared machine learning models on historical rainfall data to see which could best forecast drought.</p>
+          </div>
+          <div class="case">
+            <div class="meta"><span>Data analytics project</span><span>Dec 2025 – Mar 2026</span></div>
+            <h3 class="subtopic">The question</h3><p>Which model can best predict drought conditions from patterns in past rainfall? I used the Standardized Precipitation Index (SPI) to describe how unusual a dry or wet period was.</p>
+            <h3 class="subtopic">Analysis</h3><p>I cleaned historical rainfall records in Python, derived SPI values and plotted the patterns using Matplotlib and Seaborn. I then trained and compared several models in Python and Altair AI Studio, formerly RapidMiner.</p>
+            <ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Altair AI Studio</li></ul>
+          </div>
+        </article>
+      </div>
+      <div class="project-grid" id="extra">
+        <article class="project" id="mastitis">
+          <div class="art second pos-0" aria-hidden="true"></div>
+          <div class="project-info">
+            <p class="category">Sensor data</p>
+            <h3><a class="case-link" href="#mastitis">Bovine mastitis forecasting<span class="case-plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></a></h3>
+            <p class="summary">I paired a milk-sensing device with predictive models to explore early warning signs of bovine mastitis.</p>
+          </div>
+          <div class="case">
+            <div class="meta"><span>Smart India Hackathon</span><span>Sep 2026</span></div>
+            <h3 class="subtopic">From signal to prediction</h3><p>For Smart India Hackathon, I worked on a system that acquired signals from milk samples. I preprocessed those signals and extracted features that could be used as inputs to machine learning models.</p>
+            <h3 class="subtopic">My contribution</h3><p>I developed predictive models to explore whether patterns in the sensor readings could give an early warning of bovine mastitis. This was a hackathon prototype.</p>
+            <ul class="tags"><li>Sensor integration</li><li>Feature extraction</li><li>Machine learning</li></ul>
+          </div>
+        </article>
+        <article class="project" id="ear-eeg">
+          <div class="art second pos-1" aria-hidden="true"></div>
+          <div class="project-info">
+            <p class="category">Wearable technology</p>
+            <h3><a class="case-link" href="#ear-eeg">Ear-EEG for seizure detection<span class="case-plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></a></h3>
+            <p class="summary">My presentation on wearable ear-EEG for seizure detection reached the top 10 at PRISM 2026.</p>
+          </div>
+          <div class="case">
+            <div class="meta"><span>PRISM · MIT Pune</span><span>Mar 2026</span></div>
+            <h3 class="subtopic">Presentation</h3><p>I presented an idea for using wearable ear-EEG technology to detect epileptic seizures. The concept explored how electrical signals collected around the ear could support monitoring in a compact wearable format.</p>
+            <h3 class="subtopic">Recognition</h3><p>The presentation reached the top 10 at PRISM 2026 in Pune. The work was a research proposal.</p>
+            <ul class="tags"><li>EEG</li><li>Wearables</li><li>Biomedical signals</li></ul>
+          </div>
+        </article>
+        <article class="project" id="storage">
+          <div class="art second pos-2" aria-hidden="true"></div>
+          <div class="project-info">
+            <p class="category">Embedded systems</p>
+            <h3><a class="case-link" href="#storage">Smart onion storage<span class="case-plus" aria-hidden="true"><svg class="ico"><use href="#i-plus"/></svg></span></a></h3>
+            <p class="summary">I integrated environmental sensing and real-time data collection into an IoT storage prototype for onions.</p>
+          </div>
+          <div class="case">
+            <div class="meta"><span>Smart India Hackathon</span><span>Sep 2025</span></div>
+            <h3 class="subtopic">Design objective</h3><p>Our Smart India Hackathon project explored how to reduce spoilage and extend onion shelf life during storage.</p>
+            <h3 class="subtopic">My contribution</h3><p>I worked on an embedded system that reads environmental sensors in real time. The project combined continuous monitoring with preservation techniques to address changes in storage conditions.</p>
+            <ul class="tags"><li>IoT</li><li>Environmental sensors</li><li>Embedded systems</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap divided split" id="skills" aria-labelledby="skills-heading">
+      <div class="skills-intro">
+        <h2 id="skills-heading">Technical skills<span class="period">.</span></h2>
+        <svg class="field" width="370" height="200" viewBox="0 0 370 200" fill="none" aria-hidden="true">
+          <defs><linearGradient id="filament"><stop stop-color="#ff7e46" stop-opacity="0"/><stop offset=".32" stop-color="#ff7e46"/><stop offset=".72" stop-color="#ffc183"/><stop offset="1" stop-color="#ff7e46" stop-opacity="0"/></linearGradient></defs>
+          <g stroke="url(#filament)" stroke-width=".9" opacity=".84">
+            <path d="M0 96 C 80 218,105 -127,177 77 S 267 -14,370 112"/>
+            <path d="M0 97 C 80 213,105 -117,177 79 S 267 -4,370 111"/>
+            <path d="M0 98 C 80 208,105 -107,177 81 S 267 6,370 110"/>
+            <path d="M0 99 C 80 203,105 -97,177 83 S 267 16,370 109"/>
+            <path d="M0 100 C 80 198,105 -87,177 85 S 267 26,370 108"/>
+            <path d="M0 101 C 80 193,105 -77,177 87 S 267 36,370 107"/>
+            <path d="M0 102 C 80 188,105 -67,177 89 S 267 46,370 106"/>
+            <path d="M0 103 C 80 183,105 -57,177 91 S 267 56,370 105"/>
+            <path d="M0 104 C 80 178,105 -47,177 93 S 267 66,370 104"/>
+            <path d="M0 105 C 80 173,105 -37,177 95 S 267 76,370 103"/>
+            <path d="M0 106 C 80 168,105 -27,177 97 S 267 86,370 102"/>
+            <path d="M0 107 C 80 163,105 -17,177 99 S 267 96,370 101"/>
+            <path d="M0 108 C 80 158,105 -7,177 101 S 267 106,370 100"/>
+            <path d="M0 109 C 80 153,105 3,177 103 S 267 116,370 99"/>
+            <path d="M0 110 C 80 148,105 13,177 105 S 267 126,370 98"/>
+            <path d="M0 111 C 80 143,105 23,177 107 S 267 136,370 97"/>
+            <path d="M0 112 C 80 138,105 33,177 109 S 267 146,370 96"/>
+            <path d="M0 113 C 80 133,105 43,177 111 S 267 156,370 95"/>
+            <path d="M0 114 C 80 128,105 53,177 113 S 267 166,370 94"/>
+            <path d="M0 115 C 80 123,105 63,177 115 S 267 176,370 93"/>
+            <path d="M0 116 C 80 118,105 73,177 117 S 267 186,370 92"/>
+            <path d="M0 117 C 80 113,105 83,177 119 S 267 196,370 91"/>
+            <path d="M0 118 C 80 108,105 93,177 121 S 267 206,370 90"/>
+            <path d="M0 119 C 80 103,105 103,177 123 S 267 216,370 89"/>
+            <path d="M0 120 C 80 98,105 113,177 125 S 267 226,370 88"/>
+            <path d="M0 121 C 80 93,105 123,177 127 S 267 236,370 87"/>
+            <path d="M0 122 C 80 88,105 133,177 129 S 267 246,370 86"/>
+            <path d="M0 123 C 80 83,105 143,177 131 S 267 256,370 85"/>
+            <path d="M0 124 C 80 78,105 153,177 133 S 267 266,370 84"/>
+            <path d="M0 125 C 80 73,105 163,177 135 S 267 276,370 83"/>
+            <path d="M0 126 C 80 68,105 173,177 137 S 267 286,370 82"/>
+            <path d="M0 127 C 80 63,105 183,177 139 S 267 296,370 81"/>
+          </g>
+        </svg>
+      </div>
+      <div class="skill-list">
+        <div class="skill"><svg class="ico" aria-hidden="true"><use href="#i-monitor"/></svg><div><h3>Biomedical engineering</h3><p>Instrumentation, biosensors, medical imaging, signal acquisition and processing. Familiar with ECG, EEG, EMG, pulse oximetry and patient monitoring.</p></div></div>
+        <div class="skill"><svg class="ico" aria-hidden="true"><use href="#i-chip"/></svg><div><h3>Embedded systems & design</h3><p>Arduino programming, circuit design, sensor integration, IoT, SolidWorks and wearable device prototyping.</p></div></div>
+        <div class="skill"><svg class="ico" aria-hidden="true"><use href="#i-node"/></svg><div><h3>Machine learning</h3><p>Graph neural networks, feature engineering, model evaluation, PyTorch, PyTorch Geometric and RDKit.</p></div></div>
+        <div class="skill"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><div><h3>Programming & data analysis</h3><p>Python, MATLAB, NumPy, Pandas, Matplotlib, Seaborn, statistical analysis and data visualisation.</p></div></div>
+        <div class="skill"><svg class="ico" aria-hidden="true"><use href="#i-testing"/></svg><div><h3>Testing & quality</h3><p>Sensor calibration, functional testing, quality assurance, risk management and technical documentation.</p></div></div>
+      </div>
+    </section>
+
+    <section class="wrap divided" id="experience" aria-labelledby="experience-heading">
+      <div class="campus-spread">
+        <div class="campus-copy">
+          <h2 id="experience-heading">Experience<span class="period">.</span></h2>
+          <p class="date">May – Jul 2026</p>
+          <h3>Summer Research Intern</h3>
+          <p class="institution">IIT Dharwad · Computational Chemistry Lab</p>
+          <p class="summary">I turned 39,807 molecules into labelled graphs and trained a graph convolutional network to predict CGenFF atom types. The model reached 96.44% accuracy on molecules held out for testing.</p>
+          <a class="text-link" href="#atom-typing">Explore the research <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="campus-gallery dharwad" role="group" aria-label="IIT Dharwad campus">
+          <button class="scene lead-scene panorama" type="button" data-caption="IIT Dharwad" aria-label="Enlarge the IIT Dharwad campus panorama">
+            <img loading="lazy" width="1536" height="691" src="assets/campus/iit-panorama.webp" alt="The IIT Dharwad campus and hills under monsoon clouds">
+            <span class="scene-overlay"><span>IIT Dharwad</span><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></span>
+          </button>
+          <button class="scene" type="button" data-caption="Campus entrance" aria-label="Enlarge the IIT Dharwad entrance photo">
+            <img loading="lazy" width="1536" height="1336" src="assets/campus/iit-gate.webp" alt="The entrance to IIT Dharwad with palms along the drive">
+          </button>
+          <button class="scene" type="button" data-caption="Institute signage" aria-label="Enlarge the IIT Dharwad sign photo">
+            <img loading="lazy" width="1152" height="1536" src="assets/campus/iit-sign.webp" alt="Indian Institute of Technology Dharwad sign in Kannada, Hindi and English">
+          </button>
+        </div>
+      </div>
+      <div class="history">
+        <div class="chapter"><p class="date">Recognition</p>
+          <div><h3>Top 10 finalist at PRISM 2026</h3><p>At MIT Pune, I presented a proposal for detecting epileptic seizures with wearable ear-EEG technology. I also took part in the GE HealthCare Precision Care Challenge and two editions of Smart India Hackathon.</p></div></div>
+        <div class="chapter"><p class="date">Certification</p>
+          <div><h3>Medical Health Robotics</h3><p class="institution">Udemy</p></div></div>
+      </div>
+    </section>
+
+    <section class="wrap divided campus-spread" id="education" aria-labelledby="education-heading">
+      <div class="campus-copy">
+        <h2 id="education-heading">Education<span class="period">.</span></h2>
+        <p class="date">Class of 2027 · Pune, India</p>
+        <h3>MIT Art, Design and Technology University</h3>
+        <p class="institution">School of Bioengineering Sciences &amp; Research</p>
+        <dl class="academics">
+          <div><dt>Degree</dt><dd>B.Tech in Bioengineering</dd></div>
+          <div><dt>Specialization</dt><dd>Biomedical Engineering</dd></div>
+          <div><dt>Elective</dt><dd>Data Analytics</dd></div>
+        </dl>
+      </div>
+      <div class="campus-gallery pune" role="group" aria-label="MIT ADT University campus">
+        <button class="scene lead-scene dome" type="button" data-caption="World Peace Dome" aria-label="Enlarge the World Peace Dome photo">
+          <img loading="lazy" width="1536" height="1024" src="assets/campus/world-peace-dome.webp" alt="A dusk edit of the World Peace Dome at MIT ADT University, framed by palm trees">
+          <span class="scene-overlay"><span>World Peace Dome</span><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg></span>
+        </button>
+        <button class="scene river" type="button" data-caption="Riverside pavilions" aria-label="Enlarge the riverside photo">
+          <img loading="lazy" width="1244" height="1536" src="assets/campus/river.webp" alt="Three riverside pavilions seen through the palms on campus">
+        </button>
+        <button class="scene lights" type="button" data-caption="Campus lights" aria-label="Enlarge the campus lights photo">
+          <img loading="lazy" width="864" height="1536" src="assets/campus/lights.webp" alt="An evening crowd gathered under strings of lights on campus">
+        </button>
+        <a class="scene film" href="assets/campus/riverside.mp4" data-caption="At the riverside" aria-label="Play the 9-second riverside video at MIT ADT">
+          <img loading="lazy" width="540" height="960" src="assets/campus/river-film.webp" alt="Water cascading over a weir near the riverside pavilions">
+          <span class="play"><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg></span><span class="duration">0:09</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="wrap split">
+        <div class="invite">
+          <h2 id="contact-heading">Let’s talk<span class="period">.</span></h2>
+          <p>I’m looking for a six-month internship in biomedical engineering, medical device R&amp;D or applied machine learning.</p>
+        </div>
+        <div class="contact-info">
+          <div class="email-row">
+            <a href="mailto:princepandit2056@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-email"/></svg>princepandit2056@gmail.com</a>
+            <button type="button" id="copy" class="round" aria-label="Copy email address" title="Copy email address" hidden><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg></button>
+            <span id="copied" role="status"></span>
+          </div>
+          <a href="tel:+918669013801"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>+91 86690 13801</a>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/iprincepandit" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <a href="https://github.com/iprincepandit" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          </div>
+        </div>
+      </div>
+      <section class="wrap resume-request" id="resume" aria-labelledby="resume-heading">
+        <div>
+          <h2 id="resume-heading">Request my résumé<span class="period">.</span></h2>
+          <p>Send me a short email and I’ll reply with my latest résumé.</p>
+        </div>
+        <div class="request-actions">
+          <a href="mailto:princepandit2056@gmail.com?subject=R%C3%A9sum%C3%A9%20request%20for%20Princekumar%20Pandit&amp;body=Hi%20Princekumar%2C%0D%0A%0D%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20learn%20more%20about%20your%20work.%20Could%20you%20please%20send%20me%20your%20latest%20r%C3%A9sum%C3%A9%3F%0D%0A%0D%0AThank%20you%21" class="btn primary"><svg class="ico" aria-hidden="true"><use href="#i-email"/></svg>Open email draft</a>
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=princepandit2056%40gmail.com&amp;su=R%C3%A9sum%C3%A9%20request%20for%20Princekumar%20Pandit&amp;body=Hi%20Princekumar%2C%0D%0A%0D%0AI%20found%20your%20portfolio%20and%20would%20like%20to%20learn%20more%20about%20your%20work.%20Could%20you%20please%20send%20me%20your%20latest%20r%C3%A9sum%C3%A9%3F%0D%0A%0D%0AThank%20you%21" class="gmail-link" target="_blank" rel="noopener noreferrer">Open in Gmail <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a href="#about" class="brand" aria-label="Princekumar Pandit, home"><svg aria-hidden="true" viewBox="0 0 62 35"><use href="#logo"/></svg></a>
+    <p>© <span id="year">2026</span> Princekumar Pandit</p>
+    <a href="#about" class="top">Back to top</a>
+  </footer>
+  <dialog id="case-dialog" aria-labelledby="case-title">
+    <div class="modal-inner">
+      <form method="dialog"><span id="case-label" aria-hidden="true"></span><button type="submit" class="round dismiss" aria-label="Close project" autofocus><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button></form>
+      <div id="case-body"></div>
+    </div>
+  </dialog>
+  <dialog id="viewer" aria-label="Campus gallery">
+    <div class="viewer-inner">
+      <div class="viewer-bar"><p id="viewer-caption" aria-live="polite"></p><button type="button" class="round" id="viewer-close" aria-label="Close gallery" autofocus><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <div id="viewer-stage"></div>
+      <div class="viewer-controls">
+        <button class="round" id="prev-scene" type="button" aria-label="Previous item"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <span id="viewer-count"></span>
+        <button class="round" id="next-scene" type="button" aria-label="Next item"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
